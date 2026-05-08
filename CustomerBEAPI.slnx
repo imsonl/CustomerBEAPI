@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CustomerBEAPI.API/CustomerBEAPI.API.csproj" />
+  <Project Path="CustomerBEAPI.Application/CustomerBEAPI.Application.csproj" />
+  <Project Path="CustomerBEAPI.Domain/CustomerBEAPI.Domain.csproj" />
+  <Project Path="CustomerBEAPI.Infrastructure/CustomerBEAPI.Infrastructure.csproj" />
+</Solution>
